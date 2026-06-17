@@ -43,3 +43,8 @@ Wrangler or Workers Builds should make this easier for branch preview deploys by
 ```bash
 ALIAS="$(printf '%s' "$WORKERS_CI_BRANCH" | tr '[:upper:]' '[:lower:]' | sed -E 's/[^a-z0-9_-]+/-/g; s/-+/-/g; s/^-+//; s/-+$//' | cut -c1-63)" && bunx wrangler versions upload --preview-alias "${ALIAS:-preview}"
 ```
+
+## PR Reproduction Branch
+
+This PR intentionally uses a slash-containing branch name: chore/simplify-wrangler-deploy.
+
