@@ -1,0 +1,11 @@
+{
+  "name": "workers-preview-alias-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy:preview": "wrangler versions upload --preview-alias \"${WORKERS_CI_BRANCH}\""
+  },
+  "devDependencies": {
+    "wrangler": "^4.101.0"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "workers-preview-alias-repro",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-06-17",
+  "preview_urls": true
+}
